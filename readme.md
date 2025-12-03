@@ -16,7 +16,7 @@ U盾：            799702543  个人盾119号
 云桌面账号：p-Herou
 初始密码：Tjmnk@37462895
 新密码：hhkkOmnk@37462891
-盾号：          799702534  
+盾号：   799702534  
 
 P- 开头账号访问域名：
 https://itravel.bringmefaraway.com/
