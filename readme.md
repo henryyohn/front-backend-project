@@ -1,5 +1,4 @@
-远程办公 ：【R - BT办公】
-简历名称：Harry
+```
 入职昵称：Herou
 人才编码：HA200230
 工号：        BH00291
@@ -24,7 +23,8 @@ https://iepic.bringmefaraway.com/
 https://webhook.bringmefaraway.com/
 https://insins.bringmefaraway.com/
 
-可联系IT值班号协助测试云桌面等软件：@HT17_IT
+IT值班号：@HT17_IT
+```
 
 
 ## https://renyusuke1990.atlassian.net/browse/KAN-2724
