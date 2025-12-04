@@ -25,3 +25,21 @@ https://webhook.bringmefaraway.com/
 https://insins.bringmefaraway.com/
 
 可联系IT值班号协助测试云桌面等软件：@HT17_IT
+
+
+## https://renyusuke1990.atlassian.net/browse/KAN-2724
+
+
+https://jenkins.powerbtent.com/view/ATG-front-dev/
+
+
+https://zentao.globaldevelop.me/index.php?m=user&f=login&referer=L2luZGV4LnBocD9tPW15JmY9d29yayZtb2RlPXRhc2smdHlwZT1hc3NpZ25lZFRv
+henry
+G2hQSPmQWKt0JnNRpM
+
+
+https://allweb.globaldevelop.me/#/cluster
+
+
+kk-jenkins
+ak29EcvcV1SQnt5pdzS4pwb8i6F4qUYb
