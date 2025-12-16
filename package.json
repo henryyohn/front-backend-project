@@ -1,0 +1,25 @@
+{
+  "name": "testai",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "packageManager": "pnpm@10.25.0",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  },
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c blue,green \"corepack pnpm --filter backend dev\" \"corepack pnpm --filter frontend dev\"",
+    "dev:backend": "corepack pnpm --filter backend dev",
+    "dev:frontend": "corepack pnpm --filter frontend dev",
+    "build": "corepack pnpm --filter backend build && corepack pnpm --filter frontend build",
+    "start:backend": "corepack pnpm --filter backend start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
