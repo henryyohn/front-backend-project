@@ -1,16 +1,19 @@
-# React + Hono 前后端分离（pnpm Workspace）
+# Wishlist（愿望清单）- React + Hono（pnpm Workspace）
 
-## 目标
+## 功能目标（MVP）
 
-- **前端**：Vite + React + TypeScript
-- **后端**：Hono + Node(TypeScript)
-- **开发体验**：一条命令同时启动前端和后端；前端通过代理访问 `/api/*`
+- **认证**：用户名/密码注册登录；Google / 微信 OAuth 登录（需配置密钥）
+- **愿望清单**：列表 / 创建 / 修改 / 详情
+- **上传**：支持图片/文件上传（R2），并可通过 URL 读取
+- **前端**：PC + H5 响应式（TailwindCSS）
+- **部署**：Cloudflare Workers + D1 + R2 + Pages（低成本）
 
 ## 目录结构
 
 - `frontend/`：前端工程（Vite）
-- `backend/`：后端工程（Hono）
+- `backend/`：后端工程（Hono on Workers）
 - `pnpm-workspace.yaml`：pnpm 工作区声明
+- `docs/`：开发/部署文档
 
 ## 环境要求
 
@@ -68,6 +71,11 @@ corepack pnpm run dev:backend
 ```bash
 corepack pnpm run build
 ```
+
+## 文档
+
+- 开发文档：`docs/DEVELOPMENT.md`
+- 部署文档（Cloudflare）：`docs/DEPLOY_CLOUDFLARE.md`
 
 ## 配置说明
 

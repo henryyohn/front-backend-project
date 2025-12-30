@@ -1,0 +1,28 @@
+name = "wishlist-backend"
+main = "src/index.ts"
+compatibility_date = "2025-12-30"
+
+# 本地开发：wrangler dev 默认会绑定到 8787（我们在 package.json scripts 里也指定了）
+
+[vars]
+# 生产请替换为强随机字符串（用于签名/JWT）
+JWT_SECRET = "CHANGE_ME"
+# OAuth 回调后跳回前端的地址（生产建议是 Cloudflare Pages 域名）
+FRONTEND_URL = "http://localhost:5173"
+GOOGLE_CLIENT_ID = ""
+GOOGLE_CLIENT_SECRET = ""
+WECHAT_APP_ID = ""
+WECHAT_APP_SECRET = ""
+
+[[d1_databases]]
+binding = "DB"
+database_name = "wishlist_db"
+database_id = "REPLACE_WITH_YOUR_D1_ID"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "wishlist-images"
+
+[dev]
+port = 8787
+

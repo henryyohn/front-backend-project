@@ -1,0 +1,11 @@
+## 本地开发时可复制为 backend/.dev.vars（wrangler 会自动读取）
+JWT_SECRET=CHANGE_ME_TO_A_RANDOM_STRING
+FRONTEND_URL=http://localhost:5173
+
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+
+WECHAT_APP_ID=
+WECHAT_APP_SECRET=
+
+

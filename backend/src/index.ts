@@ -1,10 +1,19 @@
-import { serve } from '@hono/node-server'
 import { Hono } from 'hono'
 import { cors } from 'hono/cors'
+import type { Env } from './types'
+import { authRoutes } from './routes/auth'
+import { wishRoutes } from './routes/wishes'
+import { uploadRoutes } from './routes/upload'
 
-const app = new Hono()
+const app = new Hono<{ Bindings: Env }>()
 
-// 允许前端跨域访问（开发期：放开所有 origin；如需更严格可改为 http://localhost:5173）
+app.onError((err, c) => {
+  // 生产建议打点/日志平台；这里保留最小信息
+  console.error(err)
+  return c.json({ ok: false, error: { code: 'INTERNAL_ERROR', message: '服务器内部错误' } }, 500)
+})
+
+// 允许前端跨域访问（开发期：放开所有 origin；生产建议收紧）
 app.use(
   '/api/*',
   cors({
@@ -12,21 +21,14 @@ app.use(
   })
 )
 
-app.get('/api/hello', (c) => {
-  return c.json({
-    message: 'Hello from Hono!',
-    time: new Date().toISOString(),
-  })
-})
+app.get('/api/health', (c) => c.json({ ok: true, time: new Date().toISOString() }))
 
-app.get('/', (c) => c.text('Hono backend is running. Try GET /api/hello'))
+app.route('/api/auth', authRoutes)
+app.route('/api/wishes', wishRoutes)
+app.route('/api/upload', uploadRoutes)
 
-const port = Number(process.env.PORT ?? 8787)
-console.log(`Backend listening on http://localhost:${port}`)
+app.get('/', (c) => c.text('Wishlist backend is running. Try GET /api/health'))
 
-serve({
-  fetch: app.fetch,
-  port,
-})
+export default app
 
 
